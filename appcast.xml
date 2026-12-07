@@ -4,6 +4,18 @@
       <title>MacTabletMode</title>
       <language>en</language>
       <item>
+         <title>Version 1.00.3</title>
+         <pubDate>Mon, 07 Dec 2026 01:19:49 -0800</pubDate>
+         <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+         <sparkle:releaseNotesLink>https://mactabletmode.netlify.app/changelog-sparkle/releases/v1.00.3/</sparkle:releaseNotesLink>
+         <enclosure
+            url="https://github.com/steventheworker/MacTabletMode-home/releases/download/v1.00.3/MacTabletMode-1.00.3.zip"
+            sparkle:version="10003"
+            sparkle:shortVersionString="1.00.3"
+            sparkle:edSignature="3XPgYsCz3jOf54Ditw+nAnE57xMnMK6qqzVh0nxcrhTN/avtzWxaTMOTPrUiBr5PIl3ofUR2rvD+eeeW09u0DA==" length="233482"
+            type="application/octet-stream"/>
+      </item>
+      <item>
          <title>Version 1.00.2</title>
          <pubDate>Mon, 23 Nov 2026 03:43:39 -0800</pubDate>
          <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
